@@ -1,0 +1,40 @@
+# Core dependencies
+google-genai>=0.2.0
+openai>=1.0.0
+python-dotenv>=1.0.0
+
+# LangChain packages - compatible versions (tested and working together)
+langchain>=0.2.0,<0.3.0
+langchain-core>=0.2.0,<0.3.0
+langchain-community>=0.2.0,<0.3.0
+langchain-text-splitters>=0.2.0,<0.3.0
+langchain-google-genai>=1.0.0,<2.0.0
+langchain-pinecone>=0.1.0,<0.2.0
+
+# Pinecone - compatible with langchain-pinecone 0.1.x
+pinecone-client>=4.0.0,<5.0.0
+pinecone>=5.0.0,<6.0.0
+
+# PDF processing
+pypdf>=6.0.0
+
+# Fix charset warning
+charset-normalizer>=3.0.0
+numpy>=1.26.0,<2.0.0
+
+# API server
+uvicorn~=0.37.0
+fastapi~=0.118.2
+pydantic>=2.0.0,<3.0.0
+
+# Optional: Vector database clients (uncomment as needed)
+# chromadb>=0.4.0
+# weaviate-client>=3.20.0
+# qdrant-client>=1.7.0
+
+# Development dependencies
+pytest>=7.4.0
+pytest-cov>=4.1.0
+black>=23.0.0
+flake8>=6.0.0
+mypy>=1.0.0
